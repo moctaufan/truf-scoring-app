@@ -10,9 +10,9 @@ import Footer from './components/Footer.jsx'
 
 const TABS = [
   { key: 'rules',   label: 'Rules',   icon: '📖', color: '#7C6649' }, // Weathered Tan
-  { key: 'game',    label: 'Game',    icon: '🎮', color: '#C4924A' }, // Aged Brass
-  { key: 'history', label: 'History', icon: '📜', color: '#F2EAD6' }, // Raw Linen
-  { key: 'stats',   label: 'Stats',   icon: '📊', color: '#3D5C6E' }, // Engineer's Blue
+  { key: 'game',    label: 'Game',    icon: '🎮', color: '#8C3323' }, // Brick
+  { key: 'history', label: 'History', icon: '📜', color: '#3A7A96' }, // Steel (Deep Steel extension)
+  { key: 'stats',   label: 'Stats',   icon: '📊', color: '#1E3A4A' }, // Deep Steel
 ]
 
 // Top-level screen switch: Setup (no game yet) vs. the tabbed in-game app

@@ -1,22 +1,21 @@
 /*
-  COLOR PALETTE — Personal Brand 2025
-  Espresso        #1E1A12  → bg-dark, inner inputs, deepest bg layer
-  Waxed Canvas    #4A3728  → bg-card, borders, --purple (primary actions)
-  Weathered Tan   #7C6649  → ghost borders, footer text, sub-tab text, --blue (player 4)
-  Aged Brass      #C4924A  → accent / CTA / highlights — --yellow & --coral
-  Raw Linen       #F2EAD6  → primary text, light surfaces
-  Engineer's Blue #3D5C6E  → data, tags, bid hints, btn-small — --teal (player 3)
-  Bone White      #FAF7F0  → text on colored buttons
+  COLOR PALETTE — Personal Brand v3 · 2025
+  Espresso      #1E1A12  → primary text, dark mode base, bg-dark
+  Deep Steel    #1E3A4A  → brand primary: cards, nav, headers, --purple
+  Brick         #8C3323  → accent / sole CTA — --coral (btn-primary, btn-danger)
+  Weathered Tan #7C6649  → subtext, captions, muted labels — --teal / --blue
+  Raw Linen     #F2EAD6  → dark mode text, card surfaces — --yellow
+  Bone White    #FAF7F0  → text on dark/colored buttons
 */
 
 :root {
-  --purple: #4A3728;   /* Waxed Canvas    — primary actions / active states */
-  --yellow: #C4924A;   /* Aged Brass      — accent, highlights, labels      */
-  --teal:   #3D5C6E;   /* Engineer's Blue — data, bid hints, btn-small      */
-  --coral:  #C4924A;   /* Aged Brass      — danger btn, install banner      */
-  --blue:   #7C6649;   /* Weathered Tan   — player 4, secondary gradients   */
-  --bg-dark: #3A2518;  /* Lighter brown   — deepest bg layer                */
-  --bg-card: #5C3D28;  /* Warm mid-brown  — card surfaces                   */
+  --purple: #1E3A4A;   /* Deep Steel    — primary surface, active states      */
+  --yellow: #F2EAD6;   /* Raw Linen     — label text, timer, stat headers     */
+  --teal:   #7C6649;   /* Weathered Tan — bid hints, btn-small, muted data    */
+  --coral:  #8C3323;   /* Brick         — sole CTA / accent                   */
+  --blue:   #7C6649;   /* Weathered Tan — player 4, secondary elements        */
+  --bg-dark: #1E1A12;  /* Espresso      — deepest bg layer                    */
+  --bg-card: #1E3A4A;  /* Deep Steel    — card surfaces                       */
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 
@@ -27,7 +26,7 @@
 html, body, #root {
   margin: 0;
   min-height: 100vh;
-  background: linear-gradient(160deg, #3A2518, #5C3D28 50%, #3A2518);
+  background: linear-gradient(160deg, #1E1A12, #162D3A 50%, #1E1A12);
   color: #F2EAD6;
 }
 
@@ -58,7 +57,7 @@ select, input {
   padding: 28px 20px;
   width: 100%;
   max-width: 420px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
 }
 
 .app-title-row {
@@ -81,7 +80,7 @@ select, input {
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  text-shadow: 0 2px 12px rgba(74, 55, 40, 0.5);
+  text-shadow: 0 2px 12px rgba(30, 58, 74, 0.5);
   letter-spacing: 0.5px;
   white-space: nowrap;
 }
@@ -102,8 +101,8 @@ select, input {
   font-size: 12px;
   color: #7C6649;
   opacity: 0.9;
-  background: #2A1A0E;
-  border-top: 2px solid #6B4A32;
+  background: #0F1E28;
+  border-top: 2px solid #2A5068;
   padding: 10px 8px calc(10px + env(safe-area-inset-bottom));
 }
 
@@ -120,20 +119,20 @@ select, input {
   margin-bottom: 12px;
   border-radius: 12px;
   border: 2px solid transparent;
-  background: #3A2518;
+  background: #1E1A12;
   color: #F2EAD6;
   min-height: 44px;
 }
 
 .name-input:focus {
   outline: none;
-  border-color: var(--yellow);
+  border-color: var(--coral);
 }
 
 /* ---------- Buttons ---------- */
 .btn-primary {
-  background: #C4924A;
-  color: #1E1A12;
+  background: #8C3323;
+  color: #FAF7F0;
   border: none;
   border-radius: 14px;
   padding: 12px 20px;
@@ -165,7 +164,7 @@ select, input {
 
 .btn-danger {
   background: var(--coral);
-  color: #1E1A12;
+  color: #FAF7F0;
   border: none;
   border-radius: 10px;
   padding: 8px 14px;
@@ -192,14 +191,14 @@ select, input {
   display: flex;
   gap: 6px;
   padding: calc(8px + env(safe-area-inset-top)) 8px 8px;
-  background: #2A1A0E;
-  border-bottom: 2px solid #6B4A32;
+  background: #0F1E28;
+  border-bottom: 2px solid #2A5068;
 }
 
 .top-tab-btn {
   flex: 1;
   min-width: 0;
-  background: #3A2518;
+  background: #1E1A12;
   border: 2px solid var(--tab-color);
   border-radius: 14px;
   color: var(--tab-color);
@@ -225,7 +224,7 @@ select, input {
 
 .top-tab-btn.active {
   background: var(--tab-color);
-  color: #130E0A;
+  color: #FAF7F0;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
   transform: translateY(-1px);
 }
@@ -243,7 +242,7 @@ select, input {
   grid-template-columns: repeat(4, 1fr);
   gap: 6px;
   padding: 8px 4px;
-  background: rgba(19, 14, 10, 0.95);
+  background: rgba(15, 30, 40, 0.95);
   backdrop-filter: blur(4px);
   border-radius: 14px;
   margin-bottom: 12px;
@@ -254,7 +253,7 @@ select, input {
   border-radius: 12px;
   padding: 6px 4px;
   text-align: center;
-  background: #3A2518;
+  background: #1E1A12;
 }
 
 .ticker-rank-badge {
@@ -303,7 +302,7 @@ select, input {
 }
 
 .round-timer {
-  background: #3A2518;
+  background: #1E1A12;
   padding: 4px 10px;
   border-radius: 10px;
   font-weight: 700;
@@ -346,9 +345,9 @@ select, input {
   flex: 0 0 auto;
   font-size: 16px;
   font-weight: 700;
-  color: var(--teal);
-  background: rgba(61, 92, 110, 0.2);
-  border: 1px solid var(--teal);
+  color: #F2EAD6;
+  background: rgba(124, 102, 73, 0.25);
+  border: 1px solid #7C6649;
   border-radius: 999px;
   padding: 4px 14px;
   text-align: center;
@@ -378,7 +377,7 @@ select, input {
   padding: 10px;
   border-radius: 10px;
   border: none;
-  background: #3A2518;
+  background: #1E1A12;
   color: #F2EAD6;
   min-height: 44px;
 }
@@ -451,13 +450,14 @@ select, input {
 }
 
 .score-popup-card {
-  background: linear-gradient(135deg, var(--teal), var(--blue));
+  background: #1E3A4A;
   color: #F2EAD6;
   border-radius: 18px;
   padding: 20px;
   width: 90%;
   max-width: 380px;
   box-shadow: 0 10px 50px rgba(0, 0, 0, 0.5);
+  border: 1px solid #2A5068;
 }
 
 @keyframes slideIn {
@@ -474,7 +474,7 @@ select, input {
   justify-content: space-between;
   padding: 6px 0;
   font-weight: 700;
-  border-bottom: 1px solid rgba(242, 234, 214, 0.2);
+  border-bottom: 1px solid rgba(242, 234, 214, 0.15);
 }
 
 .score-popup-value {
@@ -484,8 +484,8 @@ select, input {
 }
 
 .book-badge {
-  background: #3D5C6E;
-  color: #F2EAD6;
+  background: #8C3323;
+  color: #FAF7F0;
   font-size: 10px;
   padding: 2px 6px;
   border-radius: 999px;
@@ -510,7 +510,7 @@ select, input {
   padding: 8px 0;
   font-size: 18px;
   font-weight: 700;
-  border-bottom: 1px solid #4A3728;
+  border-bottom: 1px solid #2A5068;
 }
 
 .gameover-chart {
@@ -542,7 +542,6 @@ select, input {
   overflow-x: auto;
 }
 
-/* Shared base for history-table and rules-table */
 .data-table {
   width: 100%;
   border-collapse: collapse;
@@ -550,11 +549,11 @@ select, input {
 
 .data-table th, .data-table td {
   padding: 6px 8px;
-  border: 1px solid #4A3728;
+  border: 1px solid #2A5068;
 }
 
 .data-table thead {
-  background: #3A2518;
+  background: #1E1A12;
 }
 
 .history-table {
@@ -567,7 +566,7 @@ select, input {
 }
 
 .best-round-cell {
-  background: rgba(196, 146, 74, 0.25);
+  background: rgba(140, 51, 35, 0.25);
   font-weight: 700;
 }
 
@@ -599,7 +598,7 @@ select, input {
   border-radius: 10px;
   border: none;
   margin-bottom: 10px;
-  background: #3A2518;
+  background: #1E1A12;
   color: #F2EAD6;
   min-height: 44px;
 }
@@ -633,8 +632,8 @@ select, input {
 }
 
 .sub-tabs button.active {
-  background: var(--purple);
-  color: #F2EAD6;
+  background: #8C3323;
+  color: #FAF7F0;
 }
 
 .stats-grid {
@@ -675,8 +674,8 @@ select, input {
   bottom: 70px;
   left: 10px;
   right: 10px;
-  background: linear-gradient(135deg, var(--coral), var(--yellow));
-  color: #1E1A12;
+  background: #8C3323;
+  color: #FAF7F0;
   border-radius: 14px;
   padding: 12px 14px;
   display: flex;
@@ -747,5 +746,5 @@ select, input {
 }
 
 .rules-howto {
-  border: 2px solid var(--blue);
+  border: 2px solid #2A5068;
 }
