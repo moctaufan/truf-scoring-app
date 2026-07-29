@@ -15,8 +15,8 @@
   --teal:   #3D5C6E;   /* Engineer's Blue — data, bid hints, btn-small      */
   --coral:  #C4924A;   /* Aged Brass      — danger btn, install banner      */
   --blue:   #7C6649;   /* Weathered Tan   — player 4, secondary gradients   */
-  --bg-dark: #1E1A12;  /* Espresso        — deepest bg layer                */
-  --bg-card: #3A2B1E;  /* Dark warm       — card surfaces                   */
+  --bg-dark: #3A2518;  /* Lighter brown   — deepest bg layer                */
+  --bg-card: #5C3D28;  /* Warm mid-brown  — card surfaces                   */
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 
@@ -27,7 +27,7 @@
 html, body, #root {
   margin: 0;
   min-height: 100vh;
-  background: linear-gradient(160deg, #1E1A12, #2C1A10 50%, #1E1A12);
+  background: linear-gradient(160deg, #3A2518, #5C3D28 50%, #3A2518);
   color: #F2EAD6;
 }
 
@@ -102,8 +102,8 @@ select, input {
   font-size: 12px;
   color: #7C6649;
   opacity: 0.9;
-  background: #130E0A;
-  border-top: 2px solid #4A3728;
+  background: #2A1A0E;
+  border-top: 2px solid #6B4A32;
   padding: 10px 8px calc(10px + env(safe-area-inset-bottom));
 }
 
@@ -120,7 +120,7 @@ select, input {
   margin-bottom: 12px;
   border-radius: 12px;
   border: 2px solid transparent;
-  background: #1E1A12;
+  background: #3A2518;
   color: #F2EAD6;
   min-height: 44px;
 }
@@ -192,14 +192,14 @@ select, input {
   display: flex;
   gap: 6px;
   padding: calc(8px + env(safe-area-inset-top)) 8px 8px;
-  background: #130E0A;
-  border-bottom: 2px solid #4A3728;
+  background: #2A1A0E;
+  border-bottom: 2px solid #6B4A32;
 }
 
 .top-tab-btn {
   flex: 1;
   min-width: 0;
-  background: #1E1A12;
+  background: #3A2518;
   border: 2px solid var(--tab-color);
   border-radius: 14px;
   color: var(--tab-color);
@@ -254,7 +254,7 @@ select, input {
   border-radius: 12px;
   padding: 6px 4px;
   text-align: center;
-  background: #1E1A12;
+  background: #3A2518;
 }
 
 .ticker-rank-badge {
@@ -303,7 +303,7 @@ select, input {
 }
 
 .round-timer {
-  background: #1E1A12;
+  background: #3A2518;
   padding: 4px 10px;
   border-radius: 10px;
   font-weight: 700;
@@ -378,7 +378,7 @@ select, input {
   padding: 10px;
   border-radius: 10px;
   border: none;
-  background: #1E1A12;
+  background: #3A2518;
   color: #F2EAD6;
   min-height: 44px;
 }
@@ -554,7 +554,7 @@ select, input {
 }
 
 .data-table thead {
-  background: #1E1A12;
+  background: #3A2518;
 }
 
 .history-table {
@@ -599,7 +599,7 @@ select, input {
   border-radius: 10px;
   border: none;
   margin-bottom: 10px;
-  background: #1E1A12;
+  background: #3A2518;
   color: #F2EAD6;
   min-height: 44px;
 }
