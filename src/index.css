@@ -132,8 +132,8 @@ select, input {
 
 /* ---------- Buttons ---------- */
 .btn-primary {
-  background: linear-gradient(135deg, var(--purple), var(--blue));
-  color: #FAF7F0;
+  background: #C4924A;
+  color: #1E1A12;
   border: none;
   border-radius: 14px;
   padding: 12px 20px;
@@ -330,7 +330,7 @@ select, input {
 .player-name-label {
   font-size: 19px;
   font-weight: 800;
-  color: var(--yellow);
+  color: #F2EAD6;
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
 }
 
