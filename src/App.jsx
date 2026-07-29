@@ -9,10 +9,10 @@ import InstallBanner from './components/InstallBanner.jsx'
 import Footer from './components/Footer.jsx'
 
 const TABS = [
-  { key: 'rules', label: 'Rules', icon: '📖', color: '#54a0ff' },
-  { key: 'game', label: 'Game', icon: '🎮', color: '#ff6b6b' },
-  { key: 'history', label: 'History', icon: '📜', color: '#feca57' },
-  { key: 'stats', label: 'Stats', icon: '📊', color: '#1dd1a1' },
+  { key: 'rules',   label: 'Rules',   icon: '📖', color: '#7C6649' }, // Weathered Tan
+  { key: 'game',    label: 'Game',    icon: '🎮', color: '#C4924A' }, // Aged Brass
+  { key: 'history', label: 'History', icon: '📜', color: '#F2EAD6' }, // Raw Linen
+  { key: 'stats',   label: 'Stats',   icon: '📊', color: '#3D5C6E' }, // Engineer's Blue
 ]
 
 // Top-level screen switch: Setup (no game yet) vs. the tabbed in-game app
